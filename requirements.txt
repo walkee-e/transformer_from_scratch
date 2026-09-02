@@ -1,0 +1,5 @@
+torch
+tqdm
+wandb
+huggingface_hub
+matplotlib

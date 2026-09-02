@@ -1,0 +1,529 @@
+Training device: mps
+Epoch 1/10: 100%|███████████████████████████████████████████████████████| 250/250 [01:55<00:00,  2.16batch/s, loss=5.8120]
+Validation: 100%|██████████████████████████████████████████████████████████████████████| 32/32 [00:03<00:00, 10.56batch/s]
+Epoch 1/10, train loss: 6.3248, val loss: 5.7693
+Epoch 2/10: 100%|███████████████████████████████████████████████████████| 250/250 [01:56<00:00,  2.15batch/s, loss=5.2231]
+Validation: 100%|██████████████████████████████████████████████████████████████████████| 32/32 [00:02<00:00, 10.75batch/s]
+Epoch 2/10, train loss: 5.3622, val loss: 5.2979
+Epoch 3/10: 100%|███████████████████████████████████████████████████████| 250/250 [02:01<00:00,  2.06batch/s, loss=4.9102]
+Validation: 100%|██████████████████████████████████████████████████████████████████████| 32/32 [00:03<00:00, 10.34batch/s]
+Epoch 3/10, train loss: 4.9831, val loss: 5.1432
+Epoch 4/10: 100%|███████████████████████████████████████████████████████| 250/250 [02:04<00:00,  2.01batch/s, loss=4.7640]
+Validation: 100%|██████████████████████████████████████████████████████████████████████| 32/32 [00:03<00:00, 10.58batch/s]
+Epoch 4/10, train loss: 4.8031, val loss: 5.0745
+Epoch 5/10: 100%|███████████████████████████████████████████████████████| 250/250 [02:02<00:00,  2.04batch/s, loss=4.7507]
+Validation: 100%|██████████████████████████████████████████████████████████████████████| 32/32 [00:03<00:00, 10.17batch/s]
+Epoch 5/10, train loss: 4.6824, val loss: 5.0215
+Epoch 6/10: 100%|███████████████████████████████████████████████████████| 250/250 [01:59<00:00,  2.08batch/s, loss=4.4826]
+Validation: 100%|██████████████████████████████████████████████████████████████████████| 32/32 [00:03<00:00, 10.21batch/s]
+Epoch 6/10, train loss: 4.5858, val loss: 4.9867
+Epoch 7/10: 100%|███████████████████████████████████████████████████████| 250/250 [02:03<00:00,  2.02batch/s, loss=4.3654]
+Validation: 100%|██████████████████████████████████████████████████████████████████████| 32/32 [00:03<00:00, 10.58batch/s]
+Epoch 7/10, train loss: 4.4933, val loss: 4.9579
+Epoch 8/10: 100%|███████████████████████████████████████████████████████| 250/250 [02:07<00:00,  1.97batch/s, loss=4.3672]
+Validation: 100%|██████████████████████████████████████████████████████████████████████| 32/32 [00:02<00:00, 10.72batch/s]
+Epoch 8/10, train loss: 4.4025, val loss: 4.9534
+Epoch 9/10: 100%|███████████████████████████████████████████████████████| 250/250 [02:01<00:00,  2.06batch/s, loss=4.1363]
+Validation: 100%|██████████████████████████████████████████████████████████████████████| 32/32 [00:03<00:00, 10.07batch/s]
+Epoch 9/10, train loss: 4.3086, val loss: 4.9403
+Epoch 10/10: 100%|██████████████████████████████████████████████████████| 250/250 [02:40<00:00,  1.55batch/s, loss=4.2255]
+Validation: 100%|██████████████████████████████████████████████████████████████████████| 32/32 [00:04<00:00,  6.46batch/s]
+Epoch 10/10, train loss: 4.2165, val loss: 4.9222
+Testing: 100%|██████████████████████████████████████████████████████████████████████| 500/500 [06:02<00:00,  1.38sample/s]
+Found 10 files to upload
+[K  Preparing   ████████████████████  10 / 10 ✓
+[K  Uploading   ████████████████████  -
+[K  Committing  ░░░░░░░░░░░░░░░░░░░░  0 / 10
+[K  Preparing   ████████████████████  10 / 10 ✓
+[K  Uploading   ░░░░░░░░░░░░░░░░░░░░  0 / 10 files
+[K  Committing  ░░░░░░░░░░░░░░░░░░░░  0 / 10
+[K  Preparing   ████████████████████  10 / 10 ✓
+[K  Uploading   ░░░░░░░░░░░░░░░░░░░░  0 / 10 files
+[K  Committing  ░░░░░░░░░░░░░░░░░░░░  0 / 10
+[K  Preparing   ████████████████████  10 / 10 ✓
+[K  Uploading   ░░░░░░░░░░░░░░░░░░░░  0 / 10 files
+[K  Committing  ░░░░░░░░░░░░░░░░░░░░  0 / 10
+[K  Preparing   ████████████████████  10 / 10 ✓
+[K  Uploading   ░░░░░░░░░░░░░░░░░░░░  0 / 10 files  5.11MB · 10.0MB/s
+[K  Committing  ░░░░░░░░░░░░░░░░░░░░  0 / 10
+[K  Preparing   ████████████████████  10 / 10 ✓
+[K  Uploading   ░░░░░░░░░░░░░░░░░░░░  0 / 10 files  10.8MB · 10.4MB/s
+[K  Committing  ░░░░░░░░░░░░░░░░░░░░  0 / 10
+[K  Preparing   ████████████████████  10 / 10 ✓
+[K  Uploading   ░░░░░░░░░░░░░░░░░░░░  0 / 10 files  34.6MB · 21.5MB/s
+[K  Committing  ░░░░░░░░░░░░░░░░░░░░  0 / 10
+[K  Preparing   ████████████████████  10 / 10 ✓
+[K  Uploading   ░░░░░░░░░░░░░░░░░░░░  0 / 10 files  55.0MB · 27.2MB/s
+[K  Committing  ░░░░░░░░░░░░░░░░░░░░  0 / 10
+[K  Preparing   ████████████████████  10 / 10 ✓
+[K  Uploading   ░░░░░░░░░░░░░░░░░░░░  0 / 10 files  93.6MB · 42.1MB/s
+[K  Committing  ░░░░░░░░░░░░░░░░░░░░  0 / 10
+[K  Preparing   ████████████████████  10 / 10 ✓
+[K  Uploading   ░░░░░░░░░░░░░░░░░░░░  0 / 10 files  103MB · 34.8MB/s
+[K  Committing  ░░░░░░░░░░░░░░░░░░░░  0 / 10
+[K  Preparing   ████████████████████  10 / 10 ✓
+[K  Uploading   ░░░░░░░░░░░░░░░░░░░░  0 / 10 files  122MB · 35.9MB/s
+[K  Committing  ░░░░░░░░░░░░░░░░░░░░  0 / 10
+[K  Preparing   ████████████████████  10 / 10 ✓
+[K  Uploading   ░░░░░░░░░░░░░░░░░░░░  0 / 10 files  132MB · 30.9MB/s
+[K  Committing  ░░░░░░░░░░░░░░░░░░░░  0 / 10
+[K  Preparing   ████████████████████  10 / 10 ✓
+[K  Uploading   ░░░░░░░░░░░░░░░░░░░░  0 / 10 files  143MB · 28.4MB/s
+[K  Committing  ░░░░░░░░░░░░░░░░░░░░  0 / 10
+[K  Preparing   ████████████████████  10 / 10 ✓
+[K  Uploading   ░░░░░░░░░░░░░░░░░░░░  0 / 10 files  159MB · 29.2MB/s
+[K  Committing  ░░░░░░░░░░░░░░░░░░░░  0 / 10
+[K  Preparing   ████████████████████  10 / 10 ✓
+[K  Uploading   ░░░░░░░░░░░░░░░░░░░░  0 / 10 files  184MB · 35.4MB/s
+[K  Committing  ░░░░░░░░░░░░░░░░░░░░  0 / 10
+[K  Preparing   ████████████████████  10 / 10 ✓
+[K  Uploading   ░░░░░░░░░░░░░░░░░░░░  0 / 10 files  215MB · 42.8MB/s
+[K  Committing  ░░░░░░░░░░░░░░░░░░░░  0 / 10
+[K  Preparing   ████████████████████  10 / 10 ✓
+[K  Uploading   ░░░░░░░░░░░░░░░░░░░░  0 / 10 files  240MB · 45.0MB/s
+[K  Committing  ░░░░░░░░░░░░░░░░░░░░  0 / 10
+[K  Preparing   ████████████████████  10 / 10 ✓
+[K  Uploading   ░░░░░░░░░░░░░░░░░░░░  0 / 10 files  241MB · 31.8MB/s
+[K  Committing  ░░░░░░░░░░░░░░░░░░░░  0 / 10
+[K  Preparing   ████████████████████  10 / 10 ✓
+[K  Uploading   ░░░░░░░░░░░░░░░░░░░░  0 / 10 files  274MB · 41.8MB/s
+[K  Committing  ░░░░░░░░░░░░░░░░░░░░  0 / 10
+[K  Preparing   ████████████████████  10 / 10 ✓
+[K  Uploading   ░░░░░░░░░░░░░░░░░░░░  0 / 10 files  296MB · 42.3MB/s
+[K  Committing  ░░░░░░░░░░░░░░░░░░░░  0 / 10
+[K  Preparing   ████████████████████  10 / 10 ✓
+[K  Uploading   ░░░░░░░░░░░░░░░░░░░░  0 / 10 files  309MB · 37.6MB/s
+[K  Committing  ░░░░░░░░░░░░░░░░░░░░  0 / 10
+[K  Preparing   ████████████████████  10 / 10 ✓
+[K  Uploading   ██░░░░░░░░░░░░░░░░░░  1 / 10 files  326MB · 36.0MB/s
+[K  Committing  ░░░░░░░░░░░░░░░░░░░░  0 / 10
+[K  Preparing   ████████████████████  10 / 10 ✓
+[K  Uploading   ██░░░░░░░░░░░░░░░░░░  1 / 10 files  348MB · 38.5MB/s
+[K  Committing  ░░░░░░░░░░░░░░░░░░░░  0 / 10
+[K  Preparing   ████████████████████  10 / 10 ✓
+[K  Uploading   ██░░░░░░░░░░░░░░░░░░  1 / 10 files  365MB · 36.8MB/s
+[K  Committing  ░░░░░░░░░░░░░░░░░░░░  0 / 10
+[K  Preparing   ████████████████████  10 / 10 ✓
+[K  Uploading   ██░░░░░░░░░░░░░░░░░░  1 / 10 files  374MB · 31.1MB/s
+[K  Committing  ░░░░░░░░░░░░░░░░░░░░  0 / 10
+[K  Preparing   ████████████████████  10 / 10 ✓
+[K  Uploading   ████████░░░░░░░░░░░░  4 / 10 files  378MB · 24.1MB/s
+[K  Committing  ░░░░░░░░░░░░░░░░░░░░  0 / 10
+[K  Preparing   ████████████████████  10 / 10 ✓
+[K  Uploading   ████████░░░░░░░░░░░░  4 / 10 files  379MB · 17.5MB/s
+[K  Committing  ░░░░░░░░░░░░░░░░░░░░  0 / 10
+[K  Preparing   ████████████████████  10 / 10 ✓
+[K  Uploading   ████████████░░░░░░░░  6 / 10 files  381MB · 13.3MB/s
+[K  Committing  ░░░░░░░░░░░░░░░░░░░░  0 / 10
+[K  Preparing   ████████████████████  10 / 10 ✓
+[K  Uploading   ████████████░░░░░░░░  6 / 10 files  382MB · 9.96MB/s
+[K  Committing  ░░░░░░░░░░░░░░░░░░░░  0 / 10
+[K  Preparing   ████████████████████  10 / 10 ✓
+[K  Uploading   ████████████░░░░░░░░  6 / 10 files  384MB · 7.97MB/s
+[K  Committing  ░░░░░░░░░░░░░░░░░░░░  0 / 10
+[K  Preparing   ████████████████████  10 / 10 ✓
+[K  Uploading   ████████████░░░░░░░░  6 / 10 files  385MB · 6.24MB/s
+[K  Committing  ░░░░░░░░░░░░░░░░░░░░  0 / 10
+[K  Preparing   ████████████████████  10 / 10 ✓
+[K  Uploading   ████████████░░░░░░░░  6 / 10 files  387MB · 5.36MB/s
+[K  Committing  ░░░░░░░░░░░░░░░░░░░░  0 / 10
+[K  Preparing   ████████████████████  10 / 10 ✓
+[K  Uploading   ████████████░░░░░░░░  6 / 10 files  388MB · 4.41MB/s
+[K  Committing  ░░░░░░░░░░░░░░░░░░░░  0 / 10
+[K  Preparing   ████████████████████  10 / 10 ✓
+[K  Uploading   ████████████░░░░░░░░  6 / 10 files  389MB · 3.74MB/s
+[K  Committing  ░░░░░░░░░░░░░░░░░░░░  0 / 10
+[K  Preparing   ████████████████████  10 / 10 ✓
+[K  Uploading   ████████████░░░░░░░░  6 / 10 files  391MB · 3.62MB/s
+[K  Committing  ░░░░░░░░░░░░░░░░░░░░  0 / 10
+[K  Preparing   ████████████████████  10 / 10 ✓
+[K  Uploading   ████████████░░░░░░░░  6 / 10 files  392MB · 3.19MB/s
+[K  Committing  ░░░░░░░░░░░░░░░░░░░░  0 / 10
+[K  Preparing   ████████████████████  10 / 10 ✓
+[K  Uploading   ████████████░░░░░░░░  6 / 10 files  393MB · 3.23MB/s
+[K  Committing  ░░░░░░░░░░░░░░░░░░░░  0 / 10
+[K  Preparing   ████████████████████  10 / 10 ✓
+[K  Uploading   ████████████░░░░░░░░  6 / 10 files  395MB · 3.26MB/s
+[K  Committing  ░░░░░░░░░░░░░░░░░░░░  0 / 10
+[K  Preparing   ████████████████████  10 / 10 ✓
+[K  Uploading   ████████████░░░░░░░░  6 / 10 files  396MB · 2.61MB/s
+[K  Committing  ░░░░░░░░░░░░░░░░░░░░  0 / 10
+[K  Preparing   ████████████████████  10 / 10 ✓
+[K  Uploading   ████████████░░░░░░░░  6 / 10 files  397MB · 2.83MB/s
+[K  Committing  ░░░░░░░░░░░░░░░░░░░░  0 / 10
+[K  Preparing   ████████████████████  10 / 10 ✓
+[K  Uploading   ████████████░░░░░░░░  6 / 10 files  399MB · 2.97MB/s
+[K  Committing  ░░░░░░░░░░░░░░░░░░░░  0 / 10
+[K  Preparing   ████████████████████  10 / 10 ✓
+[K  Uploading   ████████████░░░░░░░░  6 / 10 files  401MB · 3.42MB/s
+[K  Committing  ░░░░░░░░░░░░░░░░░░░░  0 / 10
+[K  Preparing   ████████████████████  10 / 10 ✓
+[K  Uploading   ████████████░░░░░░░░  6 / 10 files  402MB · 3.06MB/s
+[K  Committing  ░░░░░░░░░░░░░░░░░░░░  0 / 10
+[K  Preparing   ████████████████████  10 / 10 ✓
+[K  Uploading   ████████████░░░░░░░░  6 / 10 files  405MB · 3.45MB/s
+[K  Committing  ░░░░░░░░░░░░░░░░░░░░  0 / 10
+[K  Preparing   ████████████████████  10 / 10 ✓
+[K  Uploading   ████████████░░░░░░░░  6 / 10 files  407MB · 4.08MB/s
+[K  Committing  ░░░░░░░░░░░░░░░░░░░░  0 / 10
+[K  Preparing   ████████████████████  10 / 10 ✓
+[K  Uploading   ████████████░░░░░░░░  6 / 10 files  409MB · 3.52MB/s
+[K  Committing  ░░░░░░░░░░░░░░░░░░░░  0 / 10
+[K  Preparing   ████████████████████  10 / 10 ✓
+[K  Uploading   ████████████░░░░░░░░  6 / 10 files  410MB · 3.44MB/s
+[K  Committing  ░░░░░░░░░░░░░░░░░░░░  0 / 10
+[K  Preparing   ████████████████████  10 / 10 ✓
+[K  Uploading   ████████████░░░░░░░░  6 / 10 files  410MB · 2.41MB/s
+[K  Committing  ░░░░░░░░░░░░░░░░░░░░  0 / 10
+[K  Preparing   ████████████████████  10 / 10 ✓
+[K  Uploading   ██████████████░░░░░░  7 / 10 files  411MB · 2.02MB/s
+[K  Committing  ░░░░░░░░░░░░░░░░░░░░  0 / 10
+[K  Preparing   ████████████████████  10 / 10 ✓
+[K  Uploading   ██████████████░░░░░░  7 / 10 files  412MB · 2.08MB/s
+[K  Committing  ░░░░░░░░░░░░░░░░░░░░  0 / 10
+[K  Preparing   ████████████████████  10 / 10 ✓
+[K  Uploading   ██████████████░░░░░░  7 / 10 files  412MB · 1.79MB/s
+[K  Committing  ░░░░░░░░░░░░░░░░░░░░  0 / 10
+[K  Preparing   ████████████████████  10 / 10 ✓
+[K  Uploading   ██████████████░░░░░░  7 / 10 files  414MB · 1.92MB/s
+[K  Committing  ░░░░░░░░░░░░░░░░░░░░  0 / 10
+[K  Preparing   ████████████████████  10 / 10 ✓
+[K  Uploading   ██████████████░░░░░░  7 / 10 files  415MB · 2.02MB/s
+[K  Committing  ░░░░░░░░░░░░░░░░░░░░  0 / 10
+[K  Preparing   ████████████████████  10 / 10 ✓
+[K  Uploading   ██████████████░░░░░░  7 / 10 files  416MB · 2.08MB/s
+[K  Committing  ░░░░░░░░░░░░░░░░░░░░  0 / 10
+[K  Preparing   ████████████████████  10 / 10 ✓
+[K  Uploading   ██████████████░░░░░░  7 / 10 files  417MB · 2.13MB/s
+[K  Committing  ░░░░░░░░░░░░░░░░░░░░  0 / 10
+[K  Preparing   ████████████████████  10 / 10 ✓
+[K  Uploading   ██████████████░░░░░░  7 / 10 files  419MB · 2.83MB/s
+[K  Committing  ░░░░░░░░░░░░░░░░░░░░  0 / 10
+[K  Preparing   ████████████████████  10 / 10 ✓
+[K  Uploading   ██████████████░░░░░░  7 / 10 files  421MB · 2.98MB/s
+[K  Committing  ░░░░░░░░░░░░░░░░░░░░  0 / 10
+[K  Preparing   ████████████████████  10 / 10 ✓
+[K  Uploading   ██████████████░░░░░░  7 / 10 files  422MB · 2.76MB/s
+[K  Committing  ░░░░░░░░░░░░░░░░░░░░  0 / 10
+[K  Preparing   ████████████████████  10 / 10 ✓
+[K  Uploading   ██████████████░░░░░░  7 / 10 files  424MB · 3.27MB/s
+[K  Committing  ░░░░░░░░░░░░░░░░░░░░  0 / 10
+[K  Preparing   ████████████████████  10 / 10 ✓
+[K  Uploading   ██████████████░░░░░░  7 / 10 files  427MB · 3.97MB/s
+[K  Committing  ░░░░░░░░░░░░░░░░░░░░  0 / 10
+[K  Preparing   ████████████████████  10 / 10 ✓
+[K  Uploading   ██████████████░░░░░░  7 / 10 files  431MB · 4.81MB/s
+[K  Committing  ░░░░░░░░░░░░░░░░░░░░  0 / 10
+[K  Preparing   ████████████████████  10 / 10 ✓
+[K  Uploading   ██████████████░░░░░░  7 / 10 files  433MB · 5.04MB/s
+[K  Committing  ░░░░░░░░░░░░░░░░░░░░  0 / 10
+[K  Preparing   ████████████████████  10 / 10 ✓
+[K  Uploading   ██████████████░░░░░░  7 / 10 files  438MB · 6.20MB/s
+[K  Committing  ░░░░░░░░░░░░░░░░░░░░  0 / 10
+[K  Preparing   ████████████████████  10 / 10 ✓
+[K  Uploading   ██████████████░░░░░░  7 / 10 files  442MB · 6.67MB/s
+[K  Committing  ░░░░░░░░░░░░░░░░░░░░  0 / 10
+[K  Preparing   ████████████████████  10 / 10 ✓
+[K  Uploading   ██████████████░░░░░░  7 / 10 files  446MB · 7.33MB/s
+[K  Committing  ░░░░░░░░░░░░░░░░░░░░  0 / 10
+[K  Preparing   ████████████████████  10 / 10 ✓
+[K  Uploading   ██████████████░░░░░░  7 / 10 files  450MB · 7.37MB/s
+[K  Committing  ░░░░░░░░░░░░░░░░░░░░  0 / 10
+[K  Preparing   ████████████████████  10 / 10 ✓
+[K  Uploading   ██████████████░░░░░░  7 / 10 files  450MB · 5.16MB/s
+[K  Committing  ░░░░░░░░░░░░░░░░░░░░  0 / 10
+[K  Preparing   ████████████████████  10 / 10 ✓
+[K  Uploading   ████████████████░░░░  8 / 10 files  450MB · 3.61MB/s
+[K  Committing  ░░░░░░░░░░░░░░░░░░░░  0 / 10
+[K  Preparing   ████████████████████  10 / 10 ✓
+[K  Uploading   ████████████████░░░░  8 / 10 files  450MB · 2.53MB/s
+[K  Committing  ░░░░░░░░░░░░░░░░░░░░  0 / 10
+[K  Preparing   ████████████████████  10 / 10 ✓
+[K  Uploading   ████████████████░░░░  8 / 10 files  450MB · 1.77MB/s
+[K  Committing  ░░░░░░░░░░░░░░░░░░░░  0 / 10
+[K  Preparing   ████████████████████  10 / 10 ✓
+[K  Uploading   ████████████████░░░░  8 / 10 files  450MB · 1.24MB/s
+[K  Committing  ░░░░░░░░░░░░░░░░░░░░  0 / 10
+[K  Preparing   ████████████████████  10 / 10 ✓
+[K  Uploading   ████████████████░░░░  8 / 10 files  450MB · 867kB/s
+[K  Committing  ░░░░░░░░░░░░░░░░░░░░  0 / 10
+[K  Preparing   ████████████████████  10 / 10 ✓
+[K  Uploading   ████████████████░░░░  8 / 10 files  450MB · 607kB/s
+[K  Committing  ░░░░░░░░░░░░░░░░░░░░  0 / 10
+[K  Preparing   ████████████████████  10 / 10 ✓
+[K  Uploading   ████████████████░░░░  8 / 10 files  450MB · 425kB/s
+[K  Committing  ░░░░░░░░░░░░░░░░░░░░  0 / 10
+[K  Preparing   ████████████████████  10 / 10 ✓
+[K  Uploading   ████████████████░░░░  8 / 10 files  450MB · 297kB/s
+[K  Committing  ░░░░░░░░░░░░░░░░░░░░  0 / 10
+[K  Preparing   ████████████████████  10 / 10 ✓
+[K  Uploading   ████████████████░░░░  8 / 10 files  450MB · 208kB/s
+[K  Committing  ░░░░░░░░░░░░░░░░░░░░  0 / 10
+[K  Preparing   ████████████████████  10 / 10 ✓
+[K  Uploading   ████████████████░░░░  8 / 10 files  450MB · 146kB/s
+[K  Committing  ░░░░░░░░░░░░░░░░░░░░  0 / 10
+[K  Preparing   ████████████████████  10 / 10 ✓
+[K  Uploading   ████████████████░░░░  8 / 10 files  450MB · 102kB/s
+[K  Committing  ░░░░░░░░░░░░░░░░░░░░  0 / 10
+[K  Preparing   ████████████████████  10 / 10 ✓
+[K  Uploading   ████████████████░░░░  8 / 10 files  450MB · 71.4kB/s
+[K  Committing  ░░░░░░░░░░░░░░░░░░░░  0 / 10
+[K  Preparing   ████████████████████  10 / 10 ✓
+[K  Uploading   ████████████████░░░░  8 / 10 files  450MB · 50.0kB/s
+[K  Committing  ░░░░░░░░░░░░░░░░░░░░  0 / 10
+[K  Preparing   ████████████████████  10 / 10 ✓
+[K  Uploading   ████████████████░░░░  8 / 10 files  450MB · 35.0kB/s
+[K  Committing  ░░░░░░░░░░░░░░░░░░░░  0 / 10
+[K  Preparing   ████████████████████  10 / 10 ✓
+[K  Uploading   ████████████████░░░░  8 / 10 files  450MB · 24.5kB/s
+[K  Committing  ░░░░░░░░░░░░░░░░░░░░  0 / 10
+[K  Preparing   ████████████████████  10 / 10 ✓
+[K  Uploading   ████████████████░░░░  8 / 10 files  450MB · 17.1kB/s
+[K  Committing  ░░░░░░░░░░░░░░░░░░░░  0 / 10
+[K  Preparing   ████████████████████  10 / 10 ✓
+[K  Uploading   ████████████████░░░░  8 / 10 files  450MB · 12.0kB/s
+[K  Committing  ░░░░░░░░░░░░░░░░░░░░  0 / 10
+[K  Preparing   ████████████████████  10 / 10 ✓
+[K  Uploading   ████████████████░░░░  8 / 10 files  450MB · 8.40kB/s
+[K  Committing  ░░░░░░░░░░░░░░░░░░░░  0 / 10
+[K  Preparing   ████████████████████  10 / 10 ✓
+[K  Uploading   ████████████████░░░░  8 / 10 files  450MB · 5.88kB/s
+[K  Committing  ░░░░░░░░░░░░░░░░░░░░  0 / 10
+[K  Preparing   ████████████████████  10 / 10 ✓
+[K  Uploading   ████████████████░░░░  8 / 10 files  450MB · 4.12kB/s
+[K  Committing  ░░░░░░░░░░░░░░░░░░░░  0 / 10
+[K  Preparing   ████████████████████  10 / 10 ✓
+[K  Uploading   ████████████████░░░░  8 / 10 files  451MB · 337kB/s
+[K  Committing  ░░░░░░░░░░░░░░░░░░░░  0 / 10
+[K  Preparing   ████████████████████  10 / 10 ✓
+[K  Uploading   ████████████████░░░░  8 / 10 files  451MB · 569kB/s
+[K  Committing  ░░░░░░░░░░░░░░░░░░░░  0 / 10
+[K  Preparing   ████████████████████  10 / 10 ✓
+[K  Uploading   ████████████████░░░░  8 / 10 files  452MB · 732kB/s
+[K  Committing  ░░░░░░░░░░░░░░░░░░░░  0 / 10
+[K  Preparing   ████████████████████  10 / 10 ✓
+[K  Uploading   ████████████████░░░░  8 / 10 files  453MB · 845kB/s
+[K  Committing  ░░░░░░░░░░░░░░░░░░░░  0 / 10
+[K  Preparing   ████████████████████  10 / 10 ✓
+[K  Uploading   ████████████████░░░░  8 / 10 files  454MB · 1.27MB/s
+[K  Committing  ░░░░░░░░░░░░░░░░░░░░  0 / 10
+[K  Preparing   ████████████████████  10 / 10 ✓
+[K  Uploading   ████████████████░░░░  8 / 10 files  455MB · 1.57MB/s
+[K  Committing  ░░░░░░░░░░░░░░░░░░░░  0 / 10
+[K  Preparing   ████████████████████  10 / 10 ✓
+[K  Uploading   ████████████████░░░░  8 / 10 files  457MB · 2.10MB/s
+[K  Committing  ░░░░░░░░░░░░░░░░░░░░  0 / 10
+[K  Preparing   ████████████████████  10 / 10 ✓
+[K  Uploading   ████████████████░░░░  8 / 10 files  458MB · 2.14MB/s
+[K  Committing  ░░░░░░░░░░░░░░░░░░░░  0 / 10
+[K  Preparing   ████████████████████  10 / 10 ✓
+[K  Uploading   ████████████████░░░░  8 / 10 files  460MB · 2.85MB/s
+[K  Committing  ░░░░░░░░░░░░░░░░░░░░  0 / 10
+[K  Preparing   ████████████████████  10 / 10 ✓
+[K  Uploading   ████████████████░░░░  8 / 10 files  462MB · 3.00MB/s
+[K  Committing  ░░░░░░░░░░░░░░░░░░░░  0 / 10
+[K  Preparing   ████████████████████  10 / 10 ✓
+[K  Uploading   ████████████████░░░░  8 / 10 files  464MB · 3.44MB/s
+[K  Committing  ░░░░░░░░░░░░░░░░░░░░  0 / 10
+[K  Preparing   ████████████████████  10 / 10 ✓
+[K  Uploading   ████████████████░░░░  8 / 10 files  466MB · 3.75MB/s
+[K  Committing  ░░░░░░░░░░░░░░░░░░░░  0 / 10
+[K  Preparing   ████████████████████  10 / 10 ✓
+[K  Uploading   ████████████████░░░░  8 / 10 files  470MB · 4.63MB/s
+[K  Committing  ░░░░░░░░░░░░░░░░░░░░  0 / 10
+[K  Preparing   ████████████████████  10 / 10 ✓
+[K  Uploading   ████████████████░░░░  8 / 10 files  474MB · 5.59MB/s
+[K  Committing  ░░░░░░░░░░░░░░░░░░░░  0 / 10
+[K  Preparing   ████████████████████  10 / 10 ✓
+[K  Uploading   ████████████████░░░░  8 / 10 files  476MB · 5.60MB/s
+[K  Committing  ░░░░░░░░░░░░░░░░░░░░  0 / 10
+[K  Preparing   ████████████████████  10 / 10 ✓
+[K  Uploading   ████████████████░░░░  8 / 10 files  480MB · 6.25MB/s
+[K  Committing  ░░░░░░░░░░░░░░░░░░░░  0 / 10
+[K  Preparing   ████████████████████  10 / 10 ✓
+[K  Uploading   ████████████████░░░░  8 / 10 files  485MB · 7.06MB/s
+[K  Committing  ░░░░░░░░░░░░░░░░░░░░  0 / 10
+[K  Preparing   ████████████████████  10 / 10 ✓
+[K  Uploading   ████████████████░░░░  8 / 10 files  491MB · 8.64MB/s
+[K  Committing  ░░░░░░░░░░░░░░░░░░░░  0 / 10
+[K  Preparing   ████████████████████  10 / 10 ✓
+[K  Uploading   ████████████████░░░░  8 / 10 files  492MB · 6.57MB/s
+[K  Committing  ░░░░░░░░░░░░░░░░░░░░  0 / 10
+[K  Preparing   ████████████████████  10 / 10 ✓
+[K  Uploading   ████████████████░░░░  8 / 10 files  492MB · 4.60MB/s
+[K  Committing  ░░░░░░░░░░░░░░░░░░░░  0 / 10
+[K  Preparing   ████████████████████  10 / 10 ✓
+[K  Uploading   ██████████████████░░  9 / 10 files  492MB · 3.22MB/s
+[K  Committing  ░░░░░░░░░░░░░░░░░░░░  0 / 10
+[K  Preparing   ████████████████████  10 / 10 ✓
+[K  Uploading   ██████████████████░░  9 / 10 files  492MB · 2.25MB/s
+[K  Committing  ░░░░░░░░░░░░░░░░░░░░  0 / 10
+[K  Preparing   ████████████████████  10 / 10 ✓
+[K  Uploading   ██████████████████░░  9 / 10 files  492MB · 1.58MB/s
+[K  Committing  ░░░░░░░░░░░░░░░░░░░░  0 / 10
+[K  Preparing   ████████████████████  10 / 10 ✓
+[K  Uploading   ██████████████████░░  9 / 10 files  492MB · 1.10MB/s
+[K  Committing  ░░░░░░░░░░░░░░░░░░░░  0 / 10
+[K  Preparing   ████████████████████  10 / 10 ✓
+[K  Uploading   ██████████████████░░  9 / 10 files  492MB · 773kB/s
+[K  Committing  ░░░░░░░░░░░░░░░░░░░░  0 / 10
+[K  Preparing   ████████████████████  10 / 10 ✓
+[K  Uploading   ██████████████████░░  9 / 10 files  492MB · 541kB/s
+[K  Committing  ░░░░░░░░░░░░░░░░░░░░  0 / 10
+[K  Preparing   ████████████████████  10 / 10 ✓
+[K  Uploading   ██████████████████░░  9 / 10 files  492MB · 379kB/s
+[K  Committing  ░░░░░░░░░░░░░░░░░░░░  0 / 10
+[K  Preparing   ████████████████████  10 / 10 ✓
+[K  Uploading   ██████████████████░░  9 / 10 files  492MB · 265kB/s
+[K  Committing  ░░░░░░░░░░░░░░░░░░░░  0 / 10
+[K  Preparing   ████████████████████  10 / 10 ✓
+[K  Uploading   ██████████████████░░  9 / 10 files  492MB · 186kB/s
+[K  Committing  ░░░░░░░░░░░░░░░░░░░░  0 / 10
+[K  Preparing   ████████████████████  10 / 10 ✓
+[K  Uploading   ██████████████████░░  9 / 10 files  492MB · 130kB/s
+[K  Committing  ░░░░░░░░░░░░░░░░░░░░  0 / 10
+[K  Preparing   ████████████████████  10 / 10 ✓
+[K  Uploading   ██████████████████░░  9 / 10 files  492MB · 90.9kB/s
+[K  Committing  ░░░░░░░░░░░░░░░░░░░░  0 / 10
+[K  Preparing   ████████████████████  10 / 10 ✓
+[K  Uploading   ██████████████████░░  9 / 10 files  492MB · 63.6kB/s
+[K  Committing  ░░░░░░░░░░░░░░░░░░░░  0 / 10
+[K  Preparing   ████████████████████  10 / 10 ✓
+[K  Uploading   ██████████████████░░  9 / 10 files  492MB · 44.5kB/s
+[K  Committing  ░░░░░░░░░░░░░░░░░░░░  0 / 10
+[K  Preparing   ████████████████████  10 / 10 ✓
+[K  Uploading   ██████████████████░░  9 / 10 files  492MB · 31.2kB/s
+[K  Committing  ░░░░░░░░░░░░░░░░░░░░  0 / 10
+[K  Preparing   ████████████████████  10 / 10 ✓
+[K  Uploading   ██████████████████░░  9 / 10 files  492MB · 21.8kB/s
+[K  Committing  ░░░░░░░░░░░░░░░░░░░░  0 / 10
+[K  Preparing   ████████████████████  10 / 10 ✓
+[K  Uploading   ██████████████████░░  9 / 10 files  492MB · 15.3kB/s
+[K  Committing  ░░░░░░░░░░░░░░░░░░░░  0 / 10
+[K  Preparing   ████████████████████  10 / 10 ✓
+[K  Uploading   ██████████████████░░  9 / 10 files  492MB · 10.7kB/s
+[K  Committing  ░░░░░░░░░░░░░░░░░░░░  0 / 10
+[K  Preparing   ████████████████████  10 / 10 ✓
+[K  Uploading   ██████████████████░░  9 / 10 files  492MB · 7.49kB/s
+[K  Committing  ░░░░░░░░░░░░░░░░░░░░  0 / 10
+[K  Preparing   ████████████████████  10 / 10 ✓
+[K  Uploading   ██████████████████░░  9 / 10 files  492MB · 5.24kB/s
+[K  Committing  ░░░░░░░░░░░░░░░░░░░░  0 / 10
+[K  Preparing   ████████████████████  10 / 10 ✓
+[K  Uploading   ██████████████████░░  9 / 10 files  492MB · 3.67kB/s
+[K  Committing  ░░░░░░░░░░░░░░░░░░░░  0 / 10
+[K  Preparing   ████████████████████  10 / 10 ✓
+[K  Uploading   ██████████████████░░  9 / 10 files  492MB · 2.57kB/s
+[K  Committing  ░░░░░░░░░░░░░░░░░░░░  0 / 10
+[K  Preparing   ████████████████████  10 / 10 ✓
+[K  Uploading   ██████████████████░░  9 / 10 files  492MB · 1.80kB/s
+[K  Committing  ░░░░░░░░░░░░░░░░░░░░  0 / 10
+[K  Preparing   ████████████████████  10 / 10 ✓
+[K  Uploading   ██████████████████░░  9 / 10 files  492MB · 1.26kB/s
+[K  Committing  ░░░░░░░░░░░░░░░░░░░░  0 / 10
+[K  Preparing   ████████████████████  10 / 10 ✓
+[K  Uploading   ██████████████████░░  9 / 10 files  492MB · 881B/s
+[K  Committing  ░░░░░░░░░░░░░░░░░░░░  0 / 10
+[K  Preparing   ████████████████████  10 / 10 ✓
+[K  Uploading   ██████████████████░░  9 / 10 files  492MB · 617B/s
+[K  Committing  ░░░░░░░░░░░░░░░░░░░░  0 / 10
+[K  Preparing   ████████████████████  10 / 10 ✓
+[K  Uploading   ██████████████████░░  9 / 10 files  492MB · 432B/s
+[K  Committing  ░░░░░░░░░░░░░░░░░░░░  0 / 10
+[K  Preparing   ████████████████████  10 / 10 ✓
+[K  Uploading   ██████████████████░░  9 / 10 files  492MB · 302B/s
+[K  Committing  ░░░░░░░░░░░░░░░░░░░░  0 / 10
+[K  Preparing   ████████████████████  10 / 10 ✓
+[K  Uploading   ██████████████████░░  9 / 10 files  492MB · 211B/s
+[K  Committing  ░░░░░░░░░░░░░░░░░░░░  0 / 10
+[K  Preparing   ████████████████████  10 / 10 ✓
+[K  Uploading   ██████████████████░░  9 / 10 files  492MB · 148B/s
+[K  Committing  ░░░░░░░░░░░░░░░░░░░░  0 / 10
+[K  Preparing   ████████████████████  10 / 10 ✓
+[K  Uploading   ██████████████████░░  9 / 10 files  492MB · 104B/s
+[K  Committing  ░░░░░░░░░░░░░░░░░░░░  0 / 10
+[K  Preparing   ████████████████████  10 / 10 ✓
+[K  Uploading   ██████████████████░░  9 / 10 files  492MB · 72.5B/s
+[K  Committing  ░░░░░░░░░░░░░░░░░░░░  0 / 10
+[K  Preparing   ████████████████████  10 / 10 ✓
+[K  Uploading   ██████████████████░░  9 / 10 files  492MB · 50.8B/s
+[K  Committing  ░░░░░░░░░░░░░░░░░░░░  0 / 10
+[K  Preparing   ████████████████████  10 / 10 ✓
+[K  Uploading   ██████████████████░░  9 / 10 files  493MB · 334kB/s
+[K  Committing  ░░░░░░░░░░░░░░░░░░░░  0 / 10
+[K  Preparing   ████████████████████  10 / 10 ✓
+[K  Uploading   ██████████████████░░  9 / 10 files  493MB · 571kB/s
+[K  Committing  ░░░░░░░░░░░░░░░░░░░░  0 / 10
+[K  Preparing   ████████████████████  10 / 10 ✓
+[K  Uploading   ██████████████████░░  9 / 10 files  494MB · 737kB/s
+[K  Committing  ░░░░░░░░░░░░░░░░░░░░  0 / 10
+[K  Preparing   ████████████████████  10 / 10 ✓
+[K  Uploading   ██████████████████░░  9 / 10 files  495MB · 1.19MB/s
+[K  Committing  ░░░░░░░░░░░░░░░░░░░░  0 / 10
+[K  Preparing   ████████████████████  10 / 10 ✓
+[K  Uploading   ██████████████████░░  9 / 10 files  496MB · 1.50MB/s
+[K  Committing  ░░░░░░░░░░░░░░░░░░░░  0 / 10
+[K  Preparing   ████████████████████  10 / 10 ✓
+[K  Uploading   ██████████████████░░  9 / 10 files  497MB · 1.72MB/s
+[K  Committing  ░░░░░░░░░░░░░░░░░░░░  0 / 10
+[K  Preparing   ████████████████████  10 / 10 ✓
+[K  Uploading   ██████████████████░░  9 / 10 files  499MB · 2.22MB/s
+[K  Committing  ░░░░░░░░░░░░░░░░░░░░  0 / 10
+[K  Preparing   ████████████████████  10 / 10 ✓
+[K  Uploading   ██████████████████░░  9 / 10 files  500MB · 2.22MB/s
+[K  Committing  ░░░░░░░░░░░░░░░░░░░░  0 / 10
+[K  Preparing   ████████████████████  10 / 10 ✓
+[K  Uploading   ██████████████████░░  9 / 10 files  502MB · 2.92MB/s
+[K  Committing  ░░░░░░░░░░░░░░░░░░░░  0 / 10
+[K  Preparing   ████████████████████  10 / 10 ✓
+[K  Uploading   ██████████████████░░  9 / 10 files  505MB · 3.40MB/s
+[K  Committing  ░░░░░░░░░░░░░░░░░░░░  0 / 10
+[K  Preparing   ████████████████████  10 / 10 ✓
+[K  Uploading   ██████████████████░░  9 / 10 files  507MB · 4.05MB/s
+[K  Committing  ░░░░░░░░░░░░░░░░░░░░  0 / 10
+[K  Preparing   ████████████████████  10 / 10 ✓
+[K  Uploading   ██████████████████░░  9 / 10 files  510MB · 4.17MB/s
+[K  Committing  ░░░░░░░░░░░░░░░░░░░░  0 / 10
+[K  Preparing   ████████████████████  10 / 10 ✓
+[K  Uploading   ██████████████████░░  9 / 10 files  513MB · 4.94MB/s
+[K  Committing  ░░░░░░░░░░░░░░░░░░░░  0 / 10
+[K  Preparing   ████████████████████  10 / 10 ✓
+[K  Uploading   ██████████████████░░  9 / 10 files  517MB · 5.84MB/s
+[K  Committing  ░░░░░░░░░░░░░░░░░░░░  0 / 10
+[K  Preparing   ████████████████████  10 / 10 ✓
+[K  Uploading   ██████████████████░░  9 / 10 files  521MB · 6.45MB/s
+[K  Committing  ░░░░░░░░░░░░░░░░░░░░  0 / 10
+[K  Preparing   ████████████████████  10 / 10 ✓
+[K  Uploading   ██████████████████░░  9 / 10 files  526MB · 7.32MB/s
+[K  Committing  ░░░░░░░░░░░░░░░░░░░░  0 / 10
+[K  Preparing   ████████████████████  10 / 10 ✓
+[K  Uploading   ██████████████████░░  9 / 10 files  526MB · 5.13MB/s
+[K  Committing  ░░░░░░░░░░░░░░░░░░░░  0 / 10
+[K  Preparing   ████████████████████  10 / 10 ✓
+[K  Uploading   ██████████████████░░  9 / 10 files  526MB · 3.59MB/s
+[K  Committing  ░░░░░░░░░░░░░░░░░░░░  0 / 10
+[K  Preparing   ████████████████████  10 / 10 ✓
+[K  Uploading   ████████████████████  10 / 10 files  526MB · 2.51MB/s ✓
+[K  Committing  ░░░░░░░░░░░░░░░░░░░░  0 / 10
+[K  Preparing   ████████████████████  10 / 10 ✓
+[K  Uploading   ████████████████████  10 / 10 files  526MB · 1.76MB/s ✓
+[K  Committing  ░░░░░░░░░░░░░░░░░░░░  0 / 10
+[K  Preparing   ████████████████████  10 / 10 ✓
+[K  Uploading   ████████████████████  10 / 10 files  526MB · 1.23MB/s ✓
+[K  Committing  ░░░░░░░░░░░░░░░░░░░░  0 / 10
+[K  Preparing   ████████████████████  10 / 10 ✓
+[K  Uploading   ████████████████████  10 / 10 files  526MB · 1.23MB/s ✓
+[K  Committing  ████████████████████  10 / 10 ✓
+
+gqa test metrics
+Bit-Level Accuracy: 43.51%
+Sequence Accuracy: 0.00%
+Levenshtein Distance: 664.3860
+BLEU: 0.0228
+ROUGE:
+  rouge-1: 0.1200
+  rouge-2: 0.0146
+  rouge-l: 0.1039
+Checkpoint: /Users/samawalke/Project/Masters/ANLP/Assignment1/2022101025_assignment1/checkpoints/gqa/transformer_epoch_10.pt
+W&B run: https://wandb.ai/walke-iiit-hyderabad/anlp-assignment1/runs/b7b4b3bt
+Hugging Face model: https://huggingface.co/walke007/anlp-assignment1-gqa

@@ -1,0 +1,3 @@
+Training device: mps
+Found completed simple checkpoint at epoch 10; skipping training.
+Testing:   0%|                                                                                | 0/500 [00:00<?, ?sample/s]

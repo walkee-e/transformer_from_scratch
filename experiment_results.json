@@ -1,0 +1,19 @@
+{
+  "blt": {
+    "metrics": {
+      "bit_level_accuracy": 0.3506914073888958,
+      "sequence_accuracy": 0.004,
+      "levenshtein_distance": 439.91,
+      "bleu": 0.2564018758695149,
+      "rouge": {
+        "rouge-1": 0.5272334630710902,
+        "rouge-2": 0.474096433371682,
+        "rouge-l": 0.5266537736778467
+      }
+    },
+    "hub_url": "https://huggingface.co/walke007/anlp-assignment1-blt",
+    "checkpoint": "/Users/samawalke/Project/Masters/ANLP/Assignment1/2022101025_assignment1/checkpoints/blt/transformer_epoch_10.pt",
+    "trained": true,
+    "wandb_url": "https://wandb.ai/walke-iiit-hyderabad/anlp-assignment1/runs/tzrbijkm"
+  }
+}

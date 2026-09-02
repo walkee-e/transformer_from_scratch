@@ -1,0 +1,2 @@
+BLT training device: mps
+Training:  34%|███████████████████▍                                      | 84/250 [00:41<01:22,  2.02batch/s, loss=2.4676]

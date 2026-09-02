@@ -1,0 +1,72 @@
+_wandb:
+    value:
+        cli_version: 0.29.0
+        e:
+            hp2srda87k1udrvsnd9ezt89e3spl7cw:
+                apple:
+                    ecpuCores: 6
+                    gpuCores: 10
+                    macModel: Mac17,3
+                    memoryGb: 24
+                    name: Apple M5
+                    pcpuCores: 4
+                    ramTotalBytes: "25769803776"
+                    swapTotalBytes: "5368709120"
+                args:
+                    - --all-models
+                    - --epochs
+                    - "10"
+                    - --force-retrain
+                    - --wandb
+                    - --push-to-hub
+                codePath: src/main.py
+                codePathLocal: src/main.py
+                cpu_count: 10
+                cpu_count_logical: 10
+                disk:
+                    /:
+                        total: "994610155520"
+                        used: "151148789760"
+                email: skuedu007@gmail.com
+                executable: /Users/samawalke/Project/Masters/ANLP/Assignment1/.venv/bin/python
+                host: Samas-MacBook-Air.local
+                memory:
+                    total: "25769803776"
+                os: macOS-26.5.2-arm64-arm-64bit-Mach-O
+                program: /Users/samawalke/Project/Masters/ANLP/Assignment1/2022101025_assignment1/src/main.py
+                python: CPython 3.14.5
+                root: /Users/samawalke/Project/Masters/ANLP/Assignment1/2022101025_assignment1
+                startedAt: "2026-09-02T19:13:22.547695Z"
+                writerId: hp2srda87k1udrvsnd9ezt89e3spl7cw
+        m: []
+        python_version: 3.14.5
+        t:
+            "1":
+                - 1
+                - 49
+            "2":
+                - 1
+                - 49
+            "3":
+                - 2
+                - 13
+                - 16
+                - 61
+            "4": 3.14.5
+            "5": 0.29.0
+            "12": 0.29.0
+            "13": darwin-arm64
+epochs:
+    value: 10
+force_retrain:
+    value: true
+model_name:
+    value: rope
+use_blt:
+    value: false
+use_gqa:
+    value: false
+use_rmsnorm:
+    value: false
+use_rope:
+    value: true

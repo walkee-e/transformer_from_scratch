@@ -1,0 +1,24 @@
+2026-09-02 18:48:32,293 INFO    MainThread:18981 [wandb_setup.py:_flush():81] Current SDK version is 0.29.0
+2026-09-02 18:48:32,293 INFO    MainThread:18981 [wandb_setup.py:_flush():81] Configure stats pid to 18981
+2026-09-02 18:48:32,293 INFO    MainThread:18981 [wandb_setup.py:_flush():81] Loading settings from environment variables
+2026-09-02 18:48:32,294 INFO    MainThread:18981 [wandb_init.py:setup_run_log_directory():739] Logging user logs to /Users/samawalke/Project/Masters/ANLP/Assignment1/2022101025_assignment1/wandb/run-20260902_184832-4v6xcibx/logs/debug.log
+2026-09-02 18:48:32,294 INFO    MainThread:18981 [wandb_init.py:setup_run_log_directory():740] Logging internal logs to /Users/samawalke/Project/Masters/ANLP/Assignment1/2022101025_assignment1/wandb/run-20260902_184832-4v6xcibx/logs/debug-internal.log
+2026-09-02 18:48:32,294 INFO    MainThread:18981 [wandb_init.py:init():783] calling init triggers
+2026-09-02 18:48:32,294 INFO    MainThread:18981 [wandb_init.py:init():788] wandb.init called with sweep_config: {}
+config: {'model_name': 'simple', 'use_gqa': False, 'use_rmsnorm': False, 'use_rope': False, 'epochs': 10, '_wandb': {}}
+2026-09-02 18:48:32,294 INFO    MainThread:18981 [wandb_init.py:init():831] starting backend
+2026-09-02 18:48:32,294 INFO    MainThread:18981 [wandb_init.py:init():846] sending inform_init request
+2026-09-02 18:48:33,718 INFO    MainThread:18981 [wandb_init.py:init():851] backend started and connected
+2026-09-02 18:48:33,926 INFO    MainThread:18981 [wandb_init.py:init():921] updated telemetry
+2026-09-02 18:48:33,939 INFO    MainThread:18981 [wandb_init.py:init():944] communicating run to backend with 90.0 second timeout
+2026-09-02 18:48:35,891 INFO    MainThread:18981 [wandb_init.py:init():981] starting run threads in backend
+2026-09-02 18:48:35,931 INFO    MainThread:18981 [wandb_run.py:_console_start():2545] atexit reg
+2026-09-02 18:48:35,931 INFO    MainThread:18981 [wandb_run.py:_redirect():2395] redirect: wrap_raw
+2026-09-02 18:48:35,931 INFO    MainThread:18981 [wandb_run.py:_redirect():2464] Wrapping output streams.
+2026-09-02 18:48:35,931 INFO    MainThread:18981 [wandb_run.py:_redirect():2487] Redirects installed.
+2026-09-02 18:48:35,933 INFO    MainThread:18981 [wandb_init.py:init():1019] run started, returning control to user process
+2026-09-02 18:50:37,944 INFO    MainThread:18981 [wandb_run.py:_finish():2316] finishing run walke-iiit-hyderabad/anlp-assignment1/4v6xcibx
+2026-09-02 18:50:37,974 INFO    MainThread:18981 [wandb_run.py:_atexit_cleanup():2512] got exitcode: 0
+2026-09-02 18:50:37,982 INFO    MainThread:18981 [wandb_run.py:_restore():2494] restore
+2026-09-02 18:50:37,983 INFO    MainThread:18981 [wandb_run.py:_restore():2500] restore done
+2026-09-02 18:50:40,753 INFO    MainThread:18981 [wandb_run.py:_footer_sync_info():3917] logging synced files

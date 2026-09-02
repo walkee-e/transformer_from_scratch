@@ -1,0 +1,42 @@
+{
+  "os":  "macOS-26.5.2-arm64-arm-64bit-Mach-O",
+  "python":  "CPython 3.14.5",
+  "startedAt":  "2026-09-02T19:13:22.547695Z",
+  "args":  [
+    "--all-models",
+    "--epochs",
+    "10",
+    "--force-retrain",
+    "--wandb",
+    "--push-to-hub"
+  ],
+  "program":  "/Users/samawalke/Project/Masters/ANLP/Assignment1/2022101025_assignment1/src/main.py",
+  "codePath":  "src/main.py",
+  "codePathLocal":  "src/main.py",
+  "email":  "skuedu007@gmail.com",
+  "root":  "/Users/samawalke/Project/Masters/ANLP/Assignment1/2022101025_assignment1",
+  "host":  "Samas-MacBook-Air.local",
+  "executable":  "/Users/samawalke/Project/Masters/ANLP/Assignment1/.venv/bin/python",
+  "cpu_count":  10,
+  "cpu_count_logical":  10,
+  "disk":  {
+    "/":  {
+      "total":  "994610155520",
+      "used":  "151148789760"
+    }
+  },
+  "memory":  {
+    "total":  "25769803776"
+  },
+  "apple":  {
+    "name":  "Apple M5",
+    "ecpuCores":  6,
+    "pcpuCores":  4,
+    "gpuCores":  10,
+    "memoryGb":  24,
+    "swapTotalBytes":  "5368709120",
+    "ramTotalBytes":  "25769803776",
+    "macModel":  "Mac17,3"
+  },
+  "writerId":  "hp2srda87k1udrvsnd9ezt89e3spl7cw"
+}
