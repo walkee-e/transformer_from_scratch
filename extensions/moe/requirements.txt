@@ -1,0 +1,8 @@
+torch>=2.2
+datasets>=3
+transformers>=4.40
+huggingface_hub>=0.23
+wandb>=0.17
+sacrebleu>=2.4
+matplotlib>=3.8
+tqdm>=4.66

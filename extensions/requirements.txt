@@ -1,0 +1,3 @@
+-r moe/requirements.txt
+# The decoding experiment uses dtype=, logits_to_keep, and the Cache API.
+transformers>=4.57

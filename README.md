@@ -1,5 +1,24 @@
-# How To Use
+# Transformer from Scratch
 
+A PyTorch project exploring transformer architectures, sparse Mixture-of-Experts
+(MoE) layers, and autoregressive decoding strategies. The base implementations
+include multi-head attention, grouped-query attention, rotary positional
+embeddings, RMSNorm, and a byte latent transformer.
+
+## Experiments
+
+The implementations were developed for **different tasks**:
+
+| Component | Task | Location |
+| --- | --- | --- |
+| Base transformers | Ciphertext-to-English plaintext reconstruction | [`src/`](src/) |
+| Mixture of Experts | Vietnamese/Japanese-to-English translation using a decoder-only transformer | [`extensions/moe/`](extensions/moe/) |
+| Decoding strategies | Story continuation with pretrained Pythia-160M on ROCStories | [`extensions/decoding/`](extensions/decoding/) |
+
+The [MoE and decoding extensions](extensions/README.md) have their own dependency
+setup and run instructions. They use different models and datasets, so their
+results should be interpreted within each task. The base training and inference
+commands are below.
 
 ## Train
 
